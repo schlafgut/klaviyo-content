@@ -1,14 +1,14 @@
 {
   "kampagne_topbar": {
-    "start": "2026-11-01",
-    "ende": "2026-11-29",
-    "titel": "Black Month",
-    "angebot": "30% auf alles",
-    "zeile2": "Bester Preis des Jahres.",
+    "start": "2026-12-01",
+    "ende": "2026-12-27",
+    "titel": "X-MAS Deals",
+    "angebot": "20% auf ausgewählte Artikel",
+    "zeile2": "Rückgabe bis 31.01.2027.",
     "link_text": "Jetzt entdecken",
-    "url": "https://www.schlafgut.com/black-month/",
-    "farbe_hg": "#000000",
+    "url": "https://www.schlafgut.com/deals/",
+    "farbe_hg": "#AE3942",
     "farbe_text": "#FFFFFF",
-    "farbe_akzent": "#FFD23F"
+    "farbe_akzent": "#E9C9A0"
   }
 }
