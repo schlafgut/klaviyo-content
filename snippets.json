@@ -1,1 +1,14 @@
-{"kampagne_topbar": {"start": "2026-12-18", "ende": "2026-12-20", "titel": "X-mas Flash-Sale", "angebot": "25% auf alles", "zeile2": "Bis 22.12. bestellt, noch vor Weihnachten da!", "link_text": "Jetzt entdecken", "url": "https://www.schlafgut.com/flash-sale/", "farbe_hg": "#AE3942", "farbe_text": "#FFFFFF", "farbe_akzent": "#E9C9A0"}}
+{
+  "kampagne_topbar": {
+    "start": "2026-12-01",
+    "ende": "2026-12-27",
+    "titel": "X-MAS Deals",
+    "angebot": "20% auf ausgewählte Artikel",
+    "zeile2": "Rückgabe bis 31.01.2027.",
+    "link_text": "Jetzt entdecken",
+    "url": "https://www.schlafgut.com/deals/",
+    "farbe_hg": "#AE3942",
+    "farbe_text": "#FFFFFF",
+    "farbe_akzent": "#E9C9A0"
+  }
+}
